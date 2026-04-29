@@ -2,7 +2,10 @@ body{
     background-color: black;
     text-align:center;
     font-family:Arial, Helvetica, sans-serif;
-    margin-top:40px;
+    /* margin-top:40px; */
+    margin-top:20px;
+    overflow-x:hidden;
+    overflow-y:hidden;
 }
 select{
     margin:5px;
